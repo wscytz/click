@@ -1,0 +1,29 @@
+name: verify
+on:
+  push:
+    paths:
+      - 'SKILL.md'
+      - 'README.md'
+      - 'scripts/**'
+      - 'examples/**'
+      - 'assets/**'
+      - '.github/workflows/**'
+  pull_request:
+    paths:
+      - 'SKILL.md'
+      - 'README.md'
+      - 'scripts/**'
+      - 'examples/**'
+      - 'assets/**'
+      - '.github/workflows/**'
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1   # 2026-08 latest(major v7, Node 24)
+      - uses: actions/setup-python@v7.0.0
+        with:
+          python-version: '3.11'
+      - run: chmod +x scripts/run-all.sh
+      - run: scripts/run-all.sh

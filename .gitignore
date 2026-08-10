@@ -1,0 +1,8 @@
+# 过程/策略文档不公开(对外叙事原则,留本地)
+research/
+
+# 系统/缓存
+.DS_Store
+__pycache__/
+*.pyc
+*.swp
