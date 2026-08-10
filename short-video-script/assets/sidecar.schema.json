@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://short-video-script.local/assets/sidecar.schema.json",
+  "$id": "urn:short-video-script:sidecar",
   "title": "讯飞超拟人合成 sidecar(短视频脚本 → 配音)",
-  "description": "short-video-script skill 的可选 sidecar 输出结构。每一项对应一个镜头,字段对齐讯飞超拟人合成(super smart-tts)官方参数(parameter.oral.oral_level + parameter.tts.*)。本 skill 仅输出结构、不调用 API、不携带密钥;下游拿到此 JSON 即可直接喂给讯飞开放平台合成配音。结构可被 scripts/verify-script.py(R4 规则)自动校验。",
+  "description": "Click(short-video-script)skill 的可选 sidecar 输出结构。每一项对应一个镜头,字段对齐讯飞超拟人合成(super smart-tts)官方参数(parameter.oral.oral_level + parameter.tts.*)。本 skill 仅输出结构、不调用 API、不携带密钥;下游拿到此 JSON 即可直接喂给讯飞开放平台合成配音。结构可被 scripts/verify-script.py(R4 规则)自动校验。",
   "type": "array",
   "minItems": 1,
   "items": {
